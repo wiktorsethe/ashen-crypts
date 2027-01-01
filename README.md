@@ -4,8 +4,10 @@ An isometric action game about movement and craft. Nothing drops and nothing is 
 
 ![Blackford, the village where it starts](screenshot.png)
 
-- All of Act I, with voiced characters, side quests and six bosses
+- Two full acts: the meadows, forest, marsh and graves around Blackford, and the flooded mines beneath it
+- A story with fully voiced characters, dozens of quests, and choices that change what happens
 - Fast combat built on dodging, timing and position
+- Long boss fights with combos and phases, and every one you win stays won
 - Gear you change with mods, in any combination that fits
 - Co-op for 2 to 4 players, each on their own computer
 
